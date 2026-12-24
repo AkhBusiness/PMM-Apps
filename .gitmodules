@@ -1,0 +1,8 @@
+[submodule "PMM-Common"]
+	path = PMM-Common
+	url = https://github.com/AkhBusiness/PMM-Common.git
+	branch = main
+[submodule "MMGrab"]
+	path = MMGrab
+	url = https://github.com/AkhBusiness/MMGrab.git
+	branch = main
