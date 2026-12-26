@@ -25,6 +25,7 @@ Every app has its own icon and color. Before building an app, find its row here 
 | PMPro | Layers | Pink `#FB469D` | `#FF9ED1` | `#9C0758` |
 
 - **Icon files:** `PMM-Common/brand/<App>/`, which is `common/brand/<App>/` inside an app. Use `<App>.ico` for the app, its setup file and shortcuts, `<App>.svg` inside the window, and `PNG/` for everything else. Don't redraw or recolor them.
+- **When an icon changes:** Windows keeps showing the old one on shortcuts until the setup tells it to look again. `common/installer/shortcuts.nsh` does that, so every app's setup must use its `PMM_SHORTCUTS_PAGE`, from the latest `common`. Test it by installing over a version that had another icon and looking at the desktop, the Start menu and the taskbar.
 - **Icon background:** `#090D15` in all six.
 - **Color in the window:** the layout and fonts come from `common/ui/theme.css`. Each app changes only the accent, in its own CSS after the shared file: Deep with white text in light mode, Bright with `#090D15` text in dark mode.
 
