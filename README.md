@@ -11,6 +11,31 @@ Windows apps for media. **MM** apps are for video and audio, **PM** apps are for
 | PMBasic | Browse, edit and convert pictures | Planned |
 | PMPro | Advanced picture editing | Planned |
 
+## Visual identity
+
+Every app has its own icon and color. Before building an app, find its row here and use it.
+
+| App | Symbol | Color | Bright | Deep |
+|---|---|---|---|---|
+| MMGrab | Download arrow | Green `#00DF89` | `#24FFC4` | `#00764B` |
+| MMViewer | Play sign | Blue `#238AFF` | `#59D7FF` | `#153FD1` |
+| MMBasicStudio | Scissors | Orange `#FF8B00` | `#FFDD27` | `#D34200` |
+| MMStudioPro | Timeline | Purple `#934AFF` | `#CF92FF` | `#5526C2` |
+| PMBasic | Mountains and sun | Cyan `#00D5EB` | `#40FFFF` | `#006995` |
+| PMPro | Layers | Pink `#FB469D` | `#FF9ED1` | `#9C0758` |
+
+- **Icon files:** `PMM-Common/brand/<App>/`, which is `common/brand/<App>/` inside an app. Use `<App>.ico` for the app, its setup file and shortcuts, `<App>.svg` inside the window, and `PNG/` for everything else. Don't redraw or recolor them.
+- **Icon background:** `#090D15` in all six.
+- **Color in the window:** the layout and fonts come from `common/ui/theme.css`. Each app changes only the accent, in its own CSS after the shared file: Deep with white text in light mode, Bright with `#090D15` text in dark mode.
+
+```css
+/* Example: MMViewer */
+:root {
+  --accent: light-dark(#153FD1, #59D7FF);
+  --on-accent: light-dark(#ffffff, #090D15);
+}
+```
+
 Shared source files are in [PMM-Common](https://github.com/AkhBusiness/PMM-Common).
 
 Get everything: `git clone --recurse-submodules https://github.com/AkhBusiness/PMM-Apps.git`
