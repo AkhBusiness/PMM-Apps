@@ -6,3 +6,7 @@
 	path = MMGrab
 	url = https://github.com/AkhBusiness/MMGrab.git
 	branch = main
+[submodule "MMBasicStudio"]
+	path = MMBasicStudio
+	url = https://github.com/AkhBusiness/MMBasicStudio.git
+	branch = main
