@@ -39,4 +39,6 @@ Every app has its own icon and color. Before building an app, find its row here 
 
 Shared source files are in [PMM-Common](https://github.com/AkhBusiness/PMM-Common).
 
+**New app:** follow [NEW-APP.md](https://github.com/AkhBusiness/PMM-Common/blob/main/NEW-APP.md). **Every app:** read it and the PMM-Common README before the first work of each day.
+
 Get everything: `git clone --recurse-submodules https://github.com/AkhBusiness/PMM-Apps.git`
