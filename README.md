@@ -8,7 +8,7 @@ Windows apps for media. **MM** apps are for video and audio, **PM** apps are for
 | MMViewer | Play video and audio | Planned |
 | [MMBasicStudio](https://github.com/AkhBusiness/MMBasicStudio) | Convert, cut and merge video and audio | 0.3.2 |
 | MMStudioPro | Advanced video editing for content creators | Later |
-| PMBasic | Browse, edit and convert pictures | Planned |
+| [PMBasic](https://github.com/AkhBusiness/PMBasic) | Browse, edit and convert pictures | 0.0.1 |
 | PMPro | Advanced picture editing | Planned |
 
 ## Visual identity

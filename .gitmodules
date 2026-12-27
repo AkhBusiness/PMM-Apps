@@ -10,3 +10,7 @@
 	path = MMBasicStudio
 	url = https://github.com/AkhBusiness/MMBasicStudio.git
 	branch = main
+[submodule "PMBasic"]
+	path = PMBasic
+	url = https://github.com/AkhBusiness/PMBasic.git
+	branch = main
