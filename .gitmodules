@@ -14,3 +14,7 @@
 	path = PMBasic
 	url = https://github.com/AkhBusiness/PMBasic.git
 	branch = main
+[submodule "MMWallpaper"]
+	path = MMWallpaper
+	url = https://github.com/AkhBusiness/MMWallpaper.git
+	branch = main
