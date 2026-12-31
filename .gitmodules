@@ -18,3 +18,7 @@
 	path = MMWallpaper
 	url = https://github.com/AkhBusiness/MMWallpaper.git
 	branch = main
+[submodule "MMViewer"]
+	path = MMViewer
+	url = https://github.com/AkhBusiness/MMViewer.git
+	branch = main
